@@ -1,0 +1,14 @@
+/* Basic reset and layout */
+*{box-sizing:border-box}
+body{font-family:Arial,Helvetica,sans-serif;background:#f5f6f8;margin:0}
+.container{max-width:720px;margin:80px auto;text-align:center;padding:0 16px}
+
+/* The color box */
+#color-box{width:320px;height:200px;margin:20px auto;background:#3498db;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,0.08);transition:background 300ms ease}
+
+/* Button */
+#change-color-btn{display:inline-block;padding:12px 20px;font-size:16px;border-radius:8px;border:none;background:#2ecc71;color:#fff;cursor:pointer;box-shadow:0 4px 10px rgba(0,0,0,0.08);transition:transform 120ms ease}
+#change-color-btn:active{transform:translateY(1px)}
+
+/* Small responsive tweak */
+@media(max-width:420px){#color-box{width:90%}}
